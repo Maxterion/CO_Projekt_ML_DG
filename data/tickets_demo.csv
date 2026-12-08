@@ -1,0 +1,61 @@
+﻿ticket_id,department,title,description
+INC-001,Księgowość,Brak dostępu do folderu sieciowego Faktury_2026,Po powrocie z urlopu otrzymuję komunikat Odmowa dostępu przy próbie otwarcia udziału \\filesrv\Faktury_2026. Proszę o przywrócenie uprawnień.
+INC-002,Sprzedaż,VPN Cisco AnyConnect zrywa połączenie co 5 minut,Podczas pracy zdalnej klient Cisco AnyConnect rozłącza tunel i wyświetla błąd ERR_CONNECTION_TIMED_OUT na profilu głównym.
+INC-003,Kadry,Zablokowane konto po zmianie hasła w Active Directory,Konto USR-204 zostało zablokowane po trzech nieudanych próbach logowania rano. Nie mogę zalogować się do stacji roboczej.
+INC-004,Logistyka,Uszkodzone gniazdo USB-C w laptopie Dell Latitude 5430,Port ładowania w laptopie Dell Latitude 5430 jest luźny i stacja dokująca nie wykrywa monitorów ani zasilania.
+INC-005,Finanse,Błąd 503 w Comarch ERP Optima w całym dziale,Od godziny 8:45 żaden z 14 pracowników działu finansów nie może uruchomić Comarch ERP Optima. Pojawia się HTTP 503 Service Unavailable.
+INC-006,Marketing,Prośba o instalację Adobe Creative Cloud na nowym laptopie,Nowy pracownik działu potrzebuje pakietu Adobe Creative Cloud na stanowisku MKT-09. Zgłoszenie nie jest pilne.
+INC-007,Obsługa Klienta,Outlook nie pobiera załączników i wyrzuca błąd 0x800CCC0E,Od rana Outlook zawiesza synchronizację skrzynki działowej i pokazuje kod błędu 0x800CCC0E.
+INC-008,IT,Podejrzenie phishingu i szyfrowania plików na stacji magazynu,Na trzech komputerach w magazynie pojawiły się pliki z rozszerzeniem .locked oraz podejrzana wiadomość z załącznikiem ZIP. Wymagana natychmiastowa izolacja sieci.
+INC-009,Produkcja,Drukarka HP LaserJet M404 zacina papier na 2 piętrze,Drukarka sieciowa HP LaserJet M404 w pokoju 204 wciąga po kilka kartek naraz i wyświetla błąd zacięcia w podajniku 2.
+INC-010,Sprzedaż,Reset tokena MFA po wymianie telefonu służbowego,Wymieniłem telefon służbowy na nowy model i aplikacja Microsoft Authenticator nie posiada zapisanego profilu firmowego.
+INC-011,Administracja,Wolny internet i brak dostępu do Wi-Fi Biuro_5G,Na trzecim piętrze w sali konferencyjnej laptopy nie mogą uzyskać adresu IP z sieci Wi-Fi Biuro_5G.
+INC-012,Księgowość,Excel zawiesza się przy otwieraniu makr VBA,Po wczorajszej aktualizacji pakietu Microsoft 365 program Excel zamyka się samoczynnie przy uruchomieniu skoroszytu z makrami.
+INC-013,Zarząd,Migotanie obrazu na monitorze iiyama podłączonym przez HDMI,Monitor iiyama 27 cali na stanowisku ZAR-02 gaśnie na 2 sekundy co kilkanaście minut przy poruszeniu kablem.
+INC-014,HR,Założenie konta dla nowego stażysty od poniedziałku,"Prosimy o utworzenie konta AD, skrzynki pocztowej oraz dostępu do systemu Jira dla stażysty rozpoczynającego pracę w przyszłym tygodniu."
+INC-015,Obsługa Klienta,Całkowity brak internetu w biurze przy ul. Polnej,Wszystkie stanowiska w oddziale utraciły połączenie z siecią lokalną oraz telefonią VoIP. Router główny świeci na czerwono.
+INC-016,Logistyka,Skaner kodów kreskowych Zebra nie paruje się z terminalem,Bezprzewodowy skaner Zebra DS2208 przestał przesyłać odczyty do terminala magazynowego po rozładowaniu baterii.
+INC-017,Prawny,Brak licencji programu Adobe Acrobat Pro,Przy próbie edycji umowy PDF pojawia się komunikat o wygaśnięciu licencji Adobe Acrobat Pro dla konta USR-118.
+INC-018,Sprzedaż,Nie działa mikrofon w aplikacji Microsoft Teams,"Podczas spotkań z klientami w Teams rozmówcy mnie nie słyszą, mimo że w ustawieniach Windows pasek głośności reaguje."
+INC-019,Finanse,Brak uprawnień do zatwierdzania przelewów w systemie bankowym,Po zmianie stanowiska potrzebuję rozszerzenia roli w portalu bankowym o zatwierdzanie paczek przelewów.
+INC-020,IT,Przepełniona pamięć na serwerze bazodanowym SQL-PROD-01,Monitoring zgłasza 99% zajętości dysku na SQL-PROD-01; aplikacje produkcyjne zaczynają zwracać timeout zapytań dla całej firmy.
+INC-021,Marketing,Pęknięta klawiatura w laptopie Lenovo ThinkPad T14,Dwa klawisze (Enter i Backspace) wypadły z klawiatury w laptopie Lenovo ThinkPad T14 podczas podróży służbowej.
+INC-022,Kadry,Błąd logowania SSO przy wejściu do portalu urlopowego,Przy próbie logowania przez firmowe SSO pojawia się błąd SAML_INVALID_RESPONSE i pętla przekierowań.
+INC-023,Produkcja,Brak połączenia z bramką FortiClient VPN z sieci domowej,Klient FortiClient zatrzymuje się na 98% i wyświetla komunikat Błąd certyfikatu serwera VPN.
+INC-024,Administracja,Prośba o wymianę baterii w myszce bezprzewodowej lub nową mysz,Myszka Logitech na stanowisku ADM-07 przerywa działanie; prośba o wydanie nowej w wolnej chwili.
+INC-025,Sprzedaż,Jira ładuje się bardzo wolno i zwraca błąd 504 Gateway Timeout,Przy próbie zmiany statusu zadań w Jira strona wisi przez minutę i kończy się błędem 504.
+INC-026,Księgowość,Zbyt głośna praca wentylatora w komputerze stacjonarnym,Jednostka Dell OptiPlex pod biurkiem wyje na pełnych obrotach nawet bez uruchomionych programów.
+INC-027,Logistyka,Masowy problem z logowaniem do systemu WMS na 3 zmianie,Żaden z 20 operatorów wózka nie może zalogować się do systemu WMS od 22:00. Magazyn stoi i nie wydaje paczek.
+INC-028,Obsługa Klienta,Usunięcie uprawnień po zakończeniu umowy pracownika,Proszę o dezaktywację konta USR-312 oraz odebranie dostępów do CRM i poczty z końcem dnia 15.12.
+INC-029,HR,Niezgodne formatowanie polskich znaków przy eksporcie z systemu kadrowego,Raport CSV wygenerowany z modułu Kadry zawiera krzaki zamiast polskich znaków w programie Excel.
+INC-030,Finanse,Nie można połączyć się z siecią kablową Ethernet w pokoju 108,Po podpięciu kabla sieciowego do gniazda ściennego 108-B ikona sieci pokazuje brak połączenia Ethernet.
+INC-031,Marketing,Stacja dokująca Dell WD19 nie ładuje laptopa,"Po podłączeniu kabla ze stacji Dell WD19 działa myszka i monitor, ale poziom baterii laptopa spada do zera."
+INC-032,Prawny,Odblokowanie dostępu do zasobu SharePoint Projekty_Poufne,Potrzebuję tymczasowego dostępu tylko do odczytu do biblioteki SharePoint Projekty_Poufne na czas audytu.
+INC-033,IT,Awaria serwera pocztowego Exchange dla wszystkich użytkowników,Nikt w firmie nie odbiera ani nie wysyła wiadomości e-mail od 30 minut. Serwis SMTP nie odpowiada.
+INC-034,Sprzedaż,Aktualizacja przeglądarki Chrome zablokowana przez politykę,"Aplikacja CRM wymaga nowszej wersji Chrome, ale przycisk aktualizacji jest wyszarzony przez administratora."
+INC-035,Produkcja,Zniszczony zasilacz do czytnika RFID na linii B,Kabel zasilacza czytnika RFID został przycięty wózkiem widłowym i urządzenie nie włącza się.
+INC-036,Administracja,Nie działa VPN po przejściu na nowy router światłowodowy w domu,"W biurze wszystko działa poprawnie, natomiast z domu połączenie VPN wywala błąd DNS_PROBE_FINISHED_NXDOMAIN."
+INC-037,Księgowość,Podwójne pobranie formularza w aplikacji Płatnik,Program Płatnik wyświetla ostrzeżenie o niezgodnej wersji bazy danych po automatycznej aktualizacji Windows.
+INC-038,Kadry,Reset hasła do systemu rekrutacyjnego eRecruiter,"Użytkownik USR-087 zapomniał hasła do eRecruiter, a link resetujący nie dotarł na skrzynkę."
+INC-039,Logistyka,Pęknięta matryca w tablecie magazynowym Samsung Galaxy Tab,Tablet upadł na posadzkę podczas inwentaryzacji; połowa ekranu jest czarna i dotyk nie reaguje.
+INC-040,Obsługa Klienta,Błąd certyfikatu SSL przy otwieraniu wewnętrznego panelu CRM,Przeglądarka Edge blokuje wejście na crm.firma.local z komunikatem NET::ERR_CERT_DATE_INVALID dla całego zespołu.
+INC-041,Marketing,Prośba o utworzenie aliasu pocztowego kampanie@firma.local,Chcemy uruchomić nowy alias przekierowujący wiadomości do trzech osób z zespołu marketingu.
+INC-042,Finanse,Program Comarch ERP zawiesza się przy generowaniu pliku JPK_V7,Podczas eksportu JPK_V7 aplikacja przestaje odpowiadać i zamyka się z kodem błędu 0xC0000005.
+INC-043,Zarząd,Konfiguracja poczty firmowej na służbowym iPhone 15,Proszę o zdalną pomoc w dodaniu profilu Microsoft 365 na nowym telefonie służbowym iPhone 15.
+INC-044,Produkcja,Brak zasięgu Wi-Fi w nowej części hali montażowej,Terminale ręczne tracą połączenie z siecią Wi-Fi po przekroczeniu bramy nr 4 na hali.
+INC-045,IT,Niedostępny kontroler domeny DC-02 po restarcie,"Po nocnym patchowaniu kontroler DC-02 nie odpowiada na ping, użytkownicy mają opóźnienia przy logowaniu w całej firmie."
+INC-046,Prawny,Szyfrowanie dysku BitLocker prosi o klucz odzyskiwania,Po uruchomieniu laptopa HP EliteBook pojawił się niebieski ekran BitLocker z prośbą o 48-cyfrowy klucz.
+INC-047,Sprzedaż,Brak dostępu do raportów Power BI dla regionu Południe,W Power BI zamiast wykresów pojawia się komunikat Błąd 403 Forbidden - brak uprawnień do obszaru roboczego.
+INC-048,Administracja,Zacięta niszczarka biurowa Fellowes w sekretariacie,Niszczarka dokumentów w sekretariacie miga czerwoną diodą przegrzania i nie cofa papieru.
+INC-049,HR,Błąd synchronizacji kalendarza w aplikacji Zoom,Wtyczka Zoom dla Outlook nie dodaje linków do spotkań przy tworzeniu zaproszeń.
+INC-050,Logistyka,Brak połączenia tunelu IPSec między oddziałem Gdańsk a centralą,Cały oddział w Gdańsku nie ma dostępu do wewnętrznych zasobów centrali przez awarię tunelu IPSec.
+INC-051,Księgowość,Prośba o drugi monitor na stanowisko KSG-04,W związku z pracą na dużych zestawieniach proszę o podłączenie drugiego monitora 24 cale w wolnym terminie.
+INC-052,Obsługa Klienta,Zniknęły szablony odpowiedzi w systemie Zendesk,Po porannym odświeżeniu przeglądarki nie widzę makr działowych w Zendesk; koledzy obok mają je normalnie.
+INC-053,Marketing,Błąd podczas eksportu wideo z DaVinci Resolve,Program DaVinci Resolve zgłasza brak pamięci VRAM przy renderowaniu filmu promocyjnego na stacji MKT-03.
+INC-054,Kadry,Odblokowanie portu USB do jednorazowego zgrania zdjęć z wydarzenia,Ze względu na politykę DLP porty USB są zablokowane; potrzebuję wyjątku na jeden dzień dla aparatu.
+INC-055,Finanse,Zacinający się gładzik w laptopie Lenovo ThinkPad E15,Kursor skacze sam po ekranie przy używaniu gładzika w Lenovo ThinkPad E15.
+INC-056,Sprzedaż,Przekroczony limit miejsca w skrzynce pocztowej,Skrzynka USR-190 osiągnęła 99% pojemności i nie można wysyłać ofert z załącznikami PDF.
+INC-057,Produkcja,Awaria systemu ERP i brak możliwości drukowania etykiet wysyłkowych na wszystkich liniach,Od 10 minut żadna z 6 linii pakujących nie może pobrać zleceń z ERP ani wydrukować listów przewozowych.
+INC-058,Prawny,Nie działa podpis kwalifikowany Szafir po aktualizacji Javy,"Czytnik kart kryptograficznych jest widoczny w systemie, ale aplikacja Szafir zwraca błąd inicjalizacji biblioteki PKCS11."
+INC-059,Administracja,Przeniesienie gniazdka sieciowego po przemeblowaniu pokoju 301,Po zmianie ustawienia biurek kabel sieciowy jest za krótki; prośba o przepięcie patchcordu lub dłuższy kabel.
+INC-060,IT,Wygaśnięcie certyfikatu wildcard na bramce VPN dla wszystkich pracowników zdalnych,Wszyscy pracownicy zdalni otrzymują komunikat o nieważnym certyfikacie przy próbie wejścia na VPN.

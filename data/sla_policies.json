@@ -1,0 +1,87 @@
+{
+  "Dostępy i konta": {
+    "pojedynczy_uzytkownik": {
+      "sla_hours": 8,
+      "default_priority": "Średni",
+      "escalation_team": "L1 Identity & Access"
+    },
+    "dzial_lub_zespol": {
+      "sla_hours": 4,
+      "default_priority": "Wysoki",
+      "escalation_team": "L2 Active Directory / Entra ID"
+    },
+    "cala_firma": {
+      "sla_hours": 1,
+      "default_priority": "Krytyczny",
+      "escalation_team": "L3 Security & IAM"
+    }
+  },
+  "Sieć i VPN": {
+    "pojedynczy_uzytkownik": {
+      "sla_hours": 8,
+      "default_priority": "Średni",
+      "escalation_team": "L1 Network Support"
+    },
+    "dzial_lub_zespol": {
+      "sla_hours": 2,
+      "default_priority": "Wysoki",
+      "escalation_team": "L2 Network Operations"
+    },
+    "cala_firma": {
+      "sla_hours": 1,
+      "default_priority": "Krytyczny",
+      "escalation_team": "L3 NOC"
+    }
+  },
+  "Sprzęt": {
+    "pojedynczy_uzytkownik": {
+      "sla_hours": 24,
+      "default_priority": "Niski",
+      "escalation_team": "L1 Workplace / Serwis"
+    },
+    "dzial_lub_zespol": {
+      "sla_hours": 4,
+      "default_priority": "Wysoki",
+      "escalation_team": "L2 Hardware & Print"
+    },
+    "cala_firma": {
+      "sla_hours": 2,
+      "default_priority": "Krytyczny",
+      "escalation_team": "L2 Infrastructure"
+    }
+  },
+  "Oprogramowanie": {
+    "pojedynczy_uzytkownik": {
+      "sla_hours": 16,
+      "default_priority": "Średni",
+      "escalation_team": "L1 Application Support"
+    },
+    "dzial_lub_zespol": {
+      "sla_hours": 4,
+      "default_priority": "Wysoki",
+      "escalation_team": "L2 Business Apps"
+    },
+    "cala_firma": {
+      "sla_hours": 1,
+      "default_priority": "Krytyczny",
+      "escalation_team": "L3 App Platform"
+    }
+  },
+  "Awaria krytyczna": {
+    "pojedynczy_uzytkownik": {
+      "sla_hours": 2,
+      "default_priority": "Wysoki",
+      "escalation_team": "L2 Incident Commander"
+    },
+    "dzial_lub_zespol": {
+      "sla_hours": 1,
+      "default_priority": "Krytyczny",
+      "escalation_team": "L3 Incident Commander"
+    },
+    "cala_firma": {
+      "sla_hours": 1,
+      "default_priority": "Krytyczny",
+      "escalation_team": "Major Incident Team"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Secrets & environment
+.env
+.env.local
+*.key
+*.pem
+
+# Local runtime cache & IDE
+.cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

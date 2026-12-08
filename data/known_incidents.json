@@ -1,0 +1,23 @@
+[
+  {
+    "incident_id": "MI-2026-041",
+    "system": "Cisco AnyConnect VPN",
+    "status": "Aktywny - degradacja bramki VPN-EU-02",
+    "keywords": ["vpn", "anyconnect", "forticlient", "bramka", "tunel"],
+    "workaround": "Przełączyć profil w AnyConnect na zapasową bramkę VPN-BACKUP-01."
+  },
+  {
+    "incident_id": "MI-2026-042",
+    "system": "Comarch ERP Optima",
+    "status": "Aktywny - przeciążenie bazy SQL po nocnej aktualizacji",
+    "keywords": ["comarch", "erp", "optima", "503", "fakturowanie"],
+    "workaround": "Zespół L3 restartuje pulę IIS; unikać wielokrotnego ponawiania importu JPK."
+  },
+  {
+    "incident_id": "MI-2026-043",
+    "system": "Microsoft 365 Exchange",
+    "status": "Monitorowany - opóźnienia w synchronizacji załączników",
+    "keywords": ["exchange", "outlook", "poczta", "smtp", "0x800ccc0e"],
+    "workaround": "Tymczasowo korzystać z Outlook Web App (OWA) w przeglądarce."
+  }
+]
