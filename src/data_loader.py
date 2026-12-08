@@ -141,7 +141,7 @@ def filter_results(
             continue
         if priorities and res.priority not in priorities:
             continue
-        if only_known_incidents and not res.known_incident_match:
+        if only_known_incidents and res.known_incident_match:
             continue
         if needle:
             haystack = " ".join(
