@@ -372,7 +372,7 @@ def main() -> None:
         if not queue:
             st.info("Kolejka jest pusta. Przetwórz CSV lub wczytaj `sample_outputs/`.")
         else:
-            f1, f2, f3, f4 = st.columns([2, 2, 1.5, 2])
+            f1, f2, f3, f4 = st.columns([2, 2, 1.5, 2], vertical_alignment="bottom")
             sel_cats = f1.multiselect("Kategoria", options=list(CATEGORIES))
             sel_prios = f2.multiselect("Priorytet", options=list(PRIORITIES))
             only_inc = f3.checkbox("Tylko znane incydenty", value=False)
@@ -389,7 +389,17 @@ def main() -> None:
             st.caption(f"Wyświetlono **{len(filtered)}** z **{len(queue)}** zgłoszeń.")
             df_filtered = results_to_dataframe(filtered)
 
-            if not df_filtered.empty:
+            if df_filtered.empty:
+                st.info("Brak zgłoszeń spełniających wybrane kryteria filtrowania.")
+            else:
+                m1, m2, m3 = st.columns(3)
+                m1.metric("Wyświetlone zgłoszenia", len(filtered))
+                m2.metric("Znane incydenty", sum(1 for r in filtered if r.known_incident_match))
+                m3.metric(
+                    "Krytyczny / Wysoki",
+                    sum(1 for r in filtered if r.priority in {"Krytyczny", "Wysoki"}),
+                )
+
                 c_chart1, c_chart2 = st.columns(2)
                 with c_chart1:
                     st.markdown("**Rozkład kategorii**")
