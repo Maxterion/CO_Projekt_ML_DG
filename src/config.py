@@ -14,6 +14,8 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJECT_ROOT / "data"
 SAMPLE_OUTPUTS_DIR = PROJECT_ROOT / "sample_outputs"
 DEFAULT_CACHE_PATH = PROJECT_ROOT / ".cache" / "triage_cache.json"
+DEFAULT_USAGE_PATH = PROJECT_ROOT / ".cache" / "f0_usage.json"
+F0_MONTHLY_RECORD_LIMIT = 5000
 
 _PLACEHOLDER_KEYS = {
     "",

@@ -20,7 +20,7 @@ def build_submission_zip(output_name: str) -> Path:
             rel = item.relative_to(PROJECT_ROOT)
             if any(part in EXCLUDED_DIRS for part in rel.parts):
                 continue
-            if item.name in EXCLUDED_FILES or item.suffix in {".pyc", ".key", ".pem"}:
+            if item.name in EXCLUDED_FILES or item.suffix.lower() in {".pyc", ".key", ".pem", ".zip"}:
                 continue
             if item.is_file():
                 zf.write(item, arcname=str(Path(PROJECT_ROOT.name) / rel))

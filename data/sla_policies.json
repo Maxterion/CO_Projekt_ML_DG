@@ -83,5 +83,44 @@
       "default_priority": "Krytyczny",
       "escalation_team": "Major Incident Team"
     }
+  },
+  "_service_request_policies": {
+    "Dostępy i konta": {
+      "sla_hours": 24,
+      "default_priority": "Niski",
+      "escalation_team": "L1 Identity & Access (Fulfillment)"
+    },
+    "Sieć i VPN": {
+      "sla_hours": 24,
+      "default_priority": "Niski",
+      "escalation_team": "L1 Network Provisioning"
+    },
+    "Sprzęt": {
+      "sla_hours": 48,
+      "default_priority": "Niski",
+      "escalation_team": "L1 Workplace / Wydania sprzętu"
+    },
+    "Oprogramowanie": {
+      "sla_hours": 24,
+      "default_priority": "Niski",
+      "escalation_team": "L1 Software Deployment"
+    }
+  },
+  "_security_policies": {
+    "pojedynczy_uzytkownik": {
+      "sla_hours": 1,
+      "default_priority": "Wysoki",
+      "escalation_team": "L2 Security Operations"
+    },
+    "dzial_lub_zespol": {
+      "sla_hours": 1,
+      "default_priority": "Krytyczny",
+      "escalation_team": "L3 SOC / CSIRT"
+    },
+    "cala_firma": {
+      "sla_hours": 1,
+      "default_priority": "Krytyczny",
+      "escalation_team": "L3 SOC / CSIRT"
+    }
   }
 }

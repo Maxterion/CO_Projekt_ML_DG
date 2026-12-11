@@ -1,4 +1,4 @@
-"""Obliczanie miar jakosci klasyfikacji, ekstrakcji pol (NER), czasu oraz kosztow."""
+"""Obliczanie miar jakosci klasyfikacji, ekstrakcji pol (NER), czasu oraz zuzycia F0."""
 
 from __future__ import annotations
 
@@ -100,9 +100,11 @@ def evaluate_variant_predictions(
 
     latencies = [p.latency_ms for p in predictions]
     avg_latency_ms = round(sum(latencies) / len(latencies), 2) if latencies else 0.0
+    confidences = [p.confidence_score for p in predictions]
+    avg_confidence = round(sum(confidences) / len(confidences), 4) if confidences else 0.0
+    needs_review_count = sum(1 for p in predictions if p.needs_human_review)
     total_text_records = sum(p.text_records_used for p in predictions)
-    total_prompt_tokens = sum(p.prompt_tokens for p in predictions)
-    total_completion_tokens = sum(p.completion_tokens for p in predictions)
+    cache_hits = sum(1 for p in predictions if p.cache_hit)
     total_cost_usd = round(sum(p.estimated_cost_usd for p in predictions), 6)
 
     case_rows: list[dict[str, Any]] = []
@@ -114,6 +116,7 @@ def evaluate_variant_predictions(
         case_entry = {
             "ticket_id": pred.ticket_id,
             "title": pred.title,
+            "ticket_type": pred.ticket_type,
             "expected_category": row["expected_category"],
             "predicted_category": pred.category,
             "expected_priority": row["expected_priority"],
@@ -121,11 +124,16 @@ def evaluate_variant_predictions(
             "category_match": cat_ok,
             "priority_match": prio_ok,
             "exact_match": cat_ok and prio_ok,
+            "confidence_score": pred.confidence_score,
+            "needs_human_review": pred.needs_human_review,
             "expected_system": str(row.get("expected_system", "")),
             "predicted_system": pred.entities.system_name,
             "expected_error_code": str(row.get("expected_error_code", "")),
             "predicted_error_code": pred.entities.error_code,
+            "expected_device": str(row.get("expected_device", "")),
+            "predicted_device": pred.entities.device,
             "latency_ms": pred.latency_ms,
+            "cache_hit": pred.cache_hit,
             "estimated_cost_usd": pred.estimated_cost_usd,
             "notes": pred.confidence_note,
         }
@@ -150,9 +158,10 @@ def evaluate_variant_predictions(
             "device": dev_metrics,
         },
         "avg_latency_ms": avg_latency_ms,
+        "avg_confidence_score": avg_confidence,
+        "needs_review_count": needs_review_count,
         "total_text_records": total_text_records,
-        "total_prompt_tokens": total_prompt_tokens,
-        "total_completion_tokens": total_completion_tokens,
+        "cache_hits": cache_hits,
         "total_cost_usd": total_cost_usd,
         "error_count": len(errors),
         "errors": errors,

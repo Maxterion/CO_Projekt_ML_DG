@@ -2,11 +2,14 @@
 
 from __future__ import annotations
 
+from collections.abc import Callable
 import re
 import time
 from pathlib import Path
 
-from src.models import ExtractedEntities, TicketInput, TriageResult
+from src.models import CONFIDENCE_REVIEW_THRESHOLD, ExtractedEntities, TicketInput, TriageResult
+from src.pii import filter_and_redact_pii
+from src.similarity import annotate_queue_duplicates
 from src.tools import check_known_incidents, lookup_sla_policy
 
 _CATEGORY_KEYWORDS: dict[str, tuple[str, ...]] = {
@@ -115,21 +118,44 @@ class LocalHeuristicClassifier:
     def analyze_ticket(self, ticket: TicketInput) -> TriageResult:
         ticket.validate()
         started = time.perf_counter()
+        full_text = f"{ticket.title.strip()}. {ticket.description.strip()}"
         text = f"{ticket.title} {ticket.description}".lower()
 
         best_category = "Oprogramowanie"
         best_hits = 0
+        hits_by_cat: dict[str, int] = {}
         for category, keywords in _CATEGORY_KEYWORDS.items():
             hits = sum(1 for kw in keywords if kw in text)
+            hits_by_cat[category] = hits
             if hits > best_hits:
                 best_hits = hits
                 best_category = category
+
+        ranked_hits = sorted(hits_by_cat.values(), reverse=True)
+        top1_h = ranked_hits[0] if ranked_hits else 0
+        top2_h = ranked_hits[1] if len(ranked_hits) > 1 else 0
+        if top1_h <= 0:
+            conf_score = 0.30
+        elif top1_h == 1 and top2_h == 0:
+            conf_score = 0.58
+        else:
+            conf_score = round(
+                min(0.85, 0.38 + 0.25 * ((top1_h - top2_h) / top1_h) + 0.20 * min(1.0, top1_h / 3.0)),
+                2,
+            )
+        needs_review = conf_score < CONFIDENCE_REVIEW_THRESHOLD
 
         scope = "pojedynczy_uzytkownik"
         if any(p in text for p in ("cała firma", "wszyscy", "wszystkich działach")):
             scope = "cala_firma"
         elif any(p in text for p in ("cały dział", "kilka osób", "zespół")):
             scope = "dzial_lub_zespol"
+
+        ticket_type = "Incydent"
+        if any(w in text for w in ("ransomware", "phishing")):
+            ticket_type = "Bezpieczeństwo"
+        elif any(w in text for w in ("prośba", "w wolnej chwili", "nowy pracownik")):
+            ticket_type = "Wniosek usługowy"
 
         priority = "Średni"
         if best_category == "Awaria krytyczna" or scope == "cala_firma":
@@ -162,6 +188,7 @@ class LocalHeuristicClassifier:
 
         sla_info = lookup_sla_policy(best_category, scope, data_dir=self.data_dir)
         inc_info = check_known_incidents(system_name, data_dir=self.data_dir)
+        pii_res = filter_and_redact_pii(full_text, None)
 
         latency_ms = round((time.perf_counter() - started) * 1000.0, 2)
         return TriageResult(
@@ -171,6 +198,9 @@ class LocalHeuristicClassifier:
             variant="local_baseline",
             category=best_category,
             priority=priority,
+            ticket_type=ticket_type,
+            confidence_score=conf_score,
+            needs_human_review=needs_review,
             entities=ExtractedEntities(
                 system_name=system_name,
                 error_code=error_code,
@@ -180,14 +210,32 @@ class LocalHeuristicClassifier:
             summary=f"[Baseline lokalny] Zgłoszenie w kategorii {best_category} (priorytet {priority}).",
             suggested_action=f"Przekazać do zespołu: {sla_info.get('escalation_team', 'L1 Helpdesk')}.",
             draft_reply="Dziękujemy za zgłoszenie. Zespół IT zajął się analizą problemu.",
-            confidence_note="Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia).",
+            confidence_note="Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję).",
+            pii_detected=pii_res.detected,
+            pii_categories=pii_res.categories,
+            redacted_text=pii_res.redacted_text,
             known_incident_match=bool(inc_info.get("matched", False)),
             sla_target_hours=sla_info.get("sla_target_hours"),
+            escalation_team=str(sla_info.get("escalation_team", "L1 Helpdesk")),
             tool_calls=[],
             latency_ms=latency_ms,
-            prompt_tokens=0,
-            completion_tokens=0,
+            text_records_used=0,
+            batch_size=1,
             estimated_cost_usd=0.0,
             cache_hit=False,
             model_name="local_heuristic_v1",
         )
+
+    def analyze_tickets_batch(
+        self,
+        tickets: list[TicketInput],
+        *,
+        progress_callback: Callable[[int, int], None] | None = None,
+    ) -> list[TriageResult]:
+        out: list[TriageResult] = []
+        total = len(tickets)
+        for idx, t in enumerate(tickets, start=1):
+            out.append(self.analyze_ticket(t))
+            if progress_callback:
+                progress_callback(idx, total)
+        return annotate_queue_duplicates(out)
