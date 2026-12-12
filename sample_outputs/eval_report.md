@@ -1,6 +1,6 @@
 # Raport z ewaluacji systemu triage Helpdesk IT (Azure AI Language — Poziom A)
 
-- Data wygenerowania: `2026-12-11T02:59:53.817490+00:00`
+- Data wygenerowania: `2026-12-12T14:14:54.945137+00:00`
 - Tryb wykonania: `azure_language_plus_baseline`
 - Liczba rekordów testowych: `32`
 
@@ -8,9 +8,9 @@
 
 | Wariant | Kategoria Acc | Kategoria Macro-F1 | Priorytet Acc | Priorytet Macro-F1 | NER System F1 | NER Kod F1 | NER Sprzęt F1 | Śr. czas [ms] | Rekordy Azure F0 | Cache | Błędy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| local_baseline | 71.88% | 0.6918 | 43.75% | 0.3721 | 0.7317 | 0.8000 | 0.4444 | 0.40 | 0 | 0 | 21 |
-| azure_language_standard | 93.75% | 0.9359 | 65.62% | 0.6776 | 0.9583 | 1.0000 | 0.9091 | 0.10 | 0 | 32 | 12 |
-| azure_language_sla_hybrid | 100.00% | 1.0000 | 100.00% | 1.0000 | 1.0000 | 1.0000 | 0.9091 | 0.10 | 0 | 32 | 0 |
+| local_baseline | 71.88% | 0.6918 | 43.75% | 0.3721 | 0.7317 | 0.8000 | 0.4444 | 0.65 | 0 | 0 | 21 |
+| azure_language_standard | 93.75% | 0.9359 | 65.62% | 0.6776 | 0.9583 | 1.0000 | 0.9091 | 62.57 | 128 | 0 | 12 |
+| azure_language_sla_hybrid | 100.00% | 1.0000 | 100.00% | 1.0000 | 1.0000 | 1.0000 | 0.9091 | 38.26 | 128 | 0 | 0 |
 
 ## Przypadki testowe (pierwsze 15 rekordów — wariant `azure_language_sla_hybrid`)
 
