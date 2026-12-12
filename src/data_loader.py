@@ -200,14 +200,19 @@ def _apply_pii_mask_to_result(res: TriageResult) -> TriageResult:
     )
 
 
+def mask_results_pii(results: list[TriageResult]) -> list[TriageResult]:
+    """Zwraca liste wynikow z zamaskowanymi danymi osobowymi w polach tekstowych i metadanych."""
+    return [_apply_pii_mask_to_result(res) for res in results]
+
+
 def results_to_dataframe(results: list[TriageResult], *, mask_pii: bool = False) -> pd.DataFrame:
     """Konwertuje liste wynikow TriageResult do tabeli DataFrame (z zachowaniem schematu kolumn dla pustej listy)."""
     if not results:
         return pd.DataFrame(columns=_RESULT_DF_COLUMNS)
 
+    source = mask_results_pii(results) if mask_pii else results
     rows: list[dict[str, Any]] = []
-    for raw_res in results:
-        res = _apply_pii_mask_to_result(raw_res) if mask_pii else raw_res
+    for res in source:
         rows.append(
             {
                 "ticket_id": res.ticket_id,
@@ -294,12 +299,17 @@ def filter_results(
     return filtered
 
 
-def export_results_csv_bytes(results: list[TriageResult], *, mask_pii: bool = False) -> bytes:
-    df = results_to_dataframe(results, mask_pii=mask_pii)
-    return df.to_csv(index=False, encoding="utf-8-sig").encode("utf-8-sig")
+def export_results_csv_bytes(
+    results: list[TriageResult],
+    *,
+    mask_pii: bool = False,
+    dataframe: pd.DataFrame | None = None,
+) -> bytes:
+    df = dataframe if dataframe is not None else results_to_dataframe(results, mask_pii=mask_pii)
+    return df.to_csv(index=False).encode("utf-8-sig")
 
 
 def export_results_json_bytes(results: list[TriageResult], *, mask_pii: bool = False) -> bytes:
-    items = [_apply_pii_mask_to_result(res) if mask_pii else res for res in results]
+    items = mask_results_pii(results) if mask_pii else results
     payload = [res.to_dict() for res in items]
     return json.dumps(payload, ensure_ascii=False, indent=2).encode("utf-8")

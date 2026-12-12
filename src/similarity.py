@@ -13,6 +13,8 @@ from src.models import TriageResult
 
 DEFAULT_DUPLICATE_THRESHOLD: float = 0.45
 
+_TOKEN_RE = re.compile(r"[a-ząćęłńóśźż0-9_.-]{2,}")
+
 # Usuwamy maski PII oraz techniczne identyfikatory kont/stanowisk, by nie zawyzaly sztucznie podobienstwa
 _SCRUB_TOKENS_RE = re.compile(
     r"\[(?:PESEL|DOWÓD_OSOBISTY|PASZPORT|NIP|REGON|OSOBA|EMAIL|TELEFON|ADRES|ADRES_IP|DANE_FINANSOWE|IBAN|HASŁO_UKRYTE|ID_NARODOWE|PII:[^\]]+)\]"
@@ -84,10 +86,20 @@ def _build_similarity_text(res: TriageResult) -> str:
     cleaned = _SCRUB_TOKENS_RE.sub(" ", raw).lower()
     tokens = [
         tok
-        for tok in re.findall(r"[a-ząćęłńóśźż0-9_.-]{2,}", cleaned)
+        for tok in _TOKEN_RE.findall(cleaned)
         if tok not in _POLISH_HELPDESK_STOPWORDS
     ]
     return " ".join(tokens)
+
+
+def _fit_tfidf(corpus: list[str]):
+    vectorizer = TfidfVectorizer(
+        analyzer="char_wb",
+        ngram_range=(3, 5),
+        min_df=1,
+        sublinear_tf=True,
+    )
+    return vectorizer.fit_transform(corpus)
 
 
 def compute_similarity_matrix(results: list[TriageResult]) -> list[list[float]]:
@@ -96,25 +108,19 @@ def compute_similarity_matrix(results: list[TriageResult]) -> list[list[float]]:
         return [[1.0]] if len(results) == 1 else []
 
     corpus = [_build_similarity_text(r) for r in results]
-    if not any(c.strip() for c in corpus):
+    if not any(corpus):
         n = len(results)
         return [[1.0 if i == j else 0.0 for j in range(n)] for i in range(n)]
 
-    vectorizer = TfidfVectorizer(
-        analyzer="char_wb",
-        ngram_range=(3, 5),
-        min_df=1,
-        sublinear_tf=True,
-    )
-    tfidf = vectorizer.fit_transform(corpus)
-    sim = cosine_similarity(tfidf)
-    return sim.tolist()
+    tfidf = _fit_tfidf(corpus)
+    return cosine_similarity(tfidf).tolist()
 
 
 def annotate_queue_duplicates(
     results: list[TriageResult],
     *,
     threshold: float = DEFAULT_DUPLICATE_THRESHOLD,
+    sim_matrix: list[list[float]] | None = None,
 ) -> list[TriageResult]:
     """Oznacza w kolejce zgloszenia bedace potencjalnymi duplikatami wczesniejszych zgloszen (j < i).
 
@@ -125,16 +131,18 @@ def annotate_queue_duplicates(
     if len(results) < 2:
         return [replace(r, duplicate_of="", similarity_score=0.0) for r in results]
 
-    sim_matrix = compute_similarity_matrix(results)
+    matrix = sim_matrix if sim_matrix is not None else compute_similarity_matrix(results)
     annotated: list[TriageResult] = []
+    total = len(results)
 
     for i, res in enumerate(results):
+        row = matrix[i]
         best_prev_idx = -1
         best_prev_sim = 0.0
         for j in range(i):
             if results[j].ticket_id == res.ticket_id:
                 continue
-            s = float(sim_matrix[i][j])
+            s = float(row[j])
             if s > best_prev_sim:
                 best_prev_sim = s
                 best_prev_idx = j
@@ -152,7 +160,7 @@ def annotate_queue_duplicates(
         else:
             # Sprawdz najwyzsze podobienstwo do dowolnego innego rekordu (informacyjnie)
             max_any = max(
-                (float(sim_matrix[i][k]) for k in range(len(results)) if k != i),
+                (float(row[k]) for k in range(total) if k != i),
                 default=0.0,
             )
             annotated.append(
@@ -169,19 +177,21 @@ def detect_duplicate_pairs(
     results: list[TriageResult],
     *,
     threshold: float = DEFAULT_DUPLICATE_THRESHOLD,
+    sim_matrix: list[list[float]] | None = None,
 ) -> list[dict[str, Any]]:
     """Zwraca posortowana malejaco liste wykrytych par potencjalnych duplikatow w kolejce."""
     if len(results) < 2:
         return []
 
-    sim_matrix = compute_similarity_matrix(results)
+    matrix = sim_matrix if sim_matrix is not None else compute_similarity_matrix(results)
     pairs: list[dict[str, Any]] = []
     n = len(results)
     for i in range(n):
+        row = matrix[i]
         for j in range(i + 1, n):
             if results[i].ticket_id == results[j].ticket_id:
                 continue
-            score = float(sim_matrix[i][j])
+            score = float(row[j])
             if score >= threshold:
                 pairs.append(
                     {
@@ -199,6 +209,21 @@ def detect_duplicate_pairs(
     return pairs
 
 
+def analyze_queue_duplicates(
+    results: list[TriageResult],
+    *,
+    threshold: float = DEFAULT_DUPLICATE_THRESHOLD,
+) -> tuple[list[TriageResult], list[dict[str, Any]]]:
+    """Jednokrotnie wylicza macierz TF-IDF i zwraca (kolejka_oznaczona, lista_par_duplikatow)."""
+    if len(results) < 2:
+        return annotate_queue_duplicates(results, threshold=threshold), []
+    sim_matrix = compute_similarity_matrix(results)
+    return (
+        annotate_queue_duplicates(results, threshold=threshold, sim_matrix=sim_matrix),
+        detect_duplicate_pairs(results, threshold=threshold, sim_matrix=sim_matrix),
+    )
+
+
 def find_similar_in_queue(
     target: TriageResult,
     queue: list[TriageResult],
@@ -211,13 +236,17 @@ def find_similar_in_queue(
     if not candidates:
         return []
 
-    combined = [target, *candidates]
-    sim_matrix = compute_similarity_matrix(combined)
-    row0 = sim_matrix[0]
+    corpus = [_build_similarity_text(r) for r in (target, *candidates)]
+    if not corpus[0] or not any(corpus[1:]):
+        return []
+
+    # Licz tylko wektor podobienstwa 1 x N zamiast pelnej macierzy (N+1) x (N+1)
+    tfidf = _fit_tfidf(corpus)
+    scores = cosine_similarity(tfidf[0:1], tfidf[1:])[0]
 
     matches: list[dict[str, Any]] = []
-    for idx, cand in enumerate(candidates, start=1):
-        score = float(row0[idx])
+    for cand, raw_score in zip(candidates, scores):
+        score = float(raw_score)
         if score >= threshold:
             matches.append(
                 {

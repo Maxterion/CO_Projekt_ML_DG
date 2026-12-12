@@ -2,10 +2,11 @@
 
 from __future__ import annotations
 
-import json
-import re
 from collections import Counter, defaultdict
+from functools import lru_cache
+import json
 from pathlib import Path
+import re
 from typing import Any
 
 from src.config import DATA_DIR
@@ -85,11 +86,21 @@ def lookup_sla_policy(
     }
 
 
+_BOUNDARY_CHARS = "A-Za-z0-9ĄĆĘŁŃÓŚŹŻąćęłńóśźż"
+
+
+@lru_cache(maxsize=512)
+def _compile_token_pattern(keyword: str) -> re.Pattern[str]:
+    return re.compile(
+        rf"(?<![{_BOUNDARY_CHARS}]){re.escape(keyword)}(?![{_BOUNDARY_CHARS}])",
+        flags=re.IGNORECASE,
+    )
+
+
 def _contains_token(haystack: str, keyword: str) -> bool:
     if not keyword:
         return False
-    pattern = r"(?<![A-Za-z0-9ĄĆĘŁŃÓŚŹŻąćęłńóśźż])" + re.escape(keyword) + r"(?![A-Za-z0-9ĄĆĘŁŃÓŚŹŻąćęłńóśźż])"
-    return re.search(pattern, haystack, flags=re.IGNORECASE) is not None
+    return _compile_token_pattern(keyword).search(haystack) is not None
 
 
 def check_known_incidents(

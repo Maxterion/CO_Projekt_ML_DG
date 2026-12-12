@@ -63,6 +63,15 @@ _SECRET_RE = re.compile(
     flags=re.IGNORECASE,
 )
 
+# Tablica lokalnych regul ochronnych: (regex, indeks_grupy, kategoria_pii)
+_LOCAL_PII_RULES: tuple[tuple[re.Pattern[str], int, str], ...] = (
+    (_PESEL_RE, 0, "PLNationalID"),
+    (_EMAIL_RE, 0, "Email"),
+    (_PL_PHONE_RE, 0, "PhoneNumber"),
+    (_PL_DOWOD_RE, 1, "PLIdentityCard"),
+    (_SECRET_RE, 1, "Secret"),
+)
+
 
 @dataclass(frozen=True)
 class PiiRedactionResult:
@@ -145,16 +154,9 @@ def filter_and_redact_pii(
         )
 
     # Lokalne wzorce ochronne dla krytycznych polskich identyfikatorow i wyciekow hasel
-    for m in _PESEL_RE.finditer(text):
-        spans.append((m.start(), m.end(), "PLNationalID"))
-    for m in _EMAIL_RE.finditer(text):
-        spans.append((m.start(), m.end(), "Email"))
-    for m in _PL_PHONE_RE.finditer(text):
-        spans.append((m.start(), m.end(), "PhoneNumber"))
-    for m in _PL_DOWOD_RE.finditer(text):
-        spans.append((m.start(1), m.end(1), "PLIdentityCard"))
-    for m in _SECRET_RE.finditer(text):
-        spans.append((m.start(1), m.end(1), "Secret"))
+    for pattern, group_idx, category in _LOCAL_PII_RULES:
+        for m in pattern.finditer(text):
+            spans.append((m.start(group_idx), m.end(group_idx), category))
 
     if not spans:
         return PiiRedactionResult(detected=False, categories=[], redacted_text=text, accepted_entities=[])
@@ -174,19 +176,20 @@ def filter_and_redact_pii(
             merged.append((start, end, cat))
 
     categories_ordered: list[str] = []
-    for _, _, cat in merged:
+    parts: list[str] = []
+    cursor = 0
+    for start, end, cat in merged:
         if cat not in categories_ordered:
             categories_ordered.append(cat)
-
-    redacted = text
-    for start, end, cat in reversed(merged):
-        mask = mask_for_pii_category(cat)
-        redacted = f"{redacted[:start]}{mask}{redacted[end:]}"
+        parts.append(text[cursor:start])
+        parts.append(mask_for_pii_category(cat))
+        cursor = end
+    parts.append(text[cursor:])
 
     return PiiRedactionResult(
         detected=True,
         categories=categories_ordered,
-        redacted_text=redacted,
+        redacted_text="".join(parts),
         accepted_entities=accepted,
     )
 

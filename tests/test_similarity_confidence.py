@@ -10,6 +10,7 @@ from src.data_loader import filter_results
 from src.models import ExtractedEntities, TicketInput, TriageResult
 from src.retry_cache import ResponseCache
 from src.similarity import (
+    analyze_queue_duplicates,
     annotate_queue_duplicates,
     detect_duplicate_pairs,
     find_similar_in_queue,
@@ -133,6 +134,10 @@ def test_tfidf_duplicate_detection_handles_polish_inflection_and_filters() -> No
     assert len(pairs) == 1
     assert pairs[0]["primary_ticket_id"] == "INC-A1"
     assert pairs[0]["duplicate_ticket_id"] == "INC-A2"
+
+    combo_annotated, combo_pairs = analyze_queue_duplicates([t1, t2_dup, t3_other], threshold=0.45)
+    assert combo_annotated == annotated
+    assert combo_pairs == pairs
 
     only_dups = filter_results(annotated, only_duplicates=True)
     assert [r.ticket_id for r in only_dups] == ["INC-A2"]

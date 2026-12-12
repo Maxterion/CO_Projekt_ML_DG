@@ -94,6 +94,8 @@ _SYSTEM_PATTERNS: tuple[str, ...] = (
     "SharePoint",
 )
 
+_SYSTEM_PATTERNS_LOWER: tuple[tuple[str, str], ...] = tuple((p, p.lower()) for p in _SYSTEM_PATTERNS)
+
 _DEVICE_PATTERNS: tuple[str, ...] = (
     r"Dell\s+Latitude\s+\d+",
     r"Lenovo\s+ThinkPad\s+[A-Za-z0-9]+",
@@ -104,6 +106,11 @@ _DEVICE_PATTERNS: tuple[str, ...] = (
     r"telefon\s+służbowy",
     r"stacja\s+dokująca",
 )
+
+_DEVICE_REGEXES: tuple[re.Pattern[str], ...] = tuple(
+    re.compile(pat, flags=re.IGNORECASE) for pat in _DEVICE_PATTERNS
+)
+_ERROR_CODE_RE = re.compile(r"\b(?:ERR_[A-Z0-9_]+|0x[0-9A-Fa-f]{6,8}|HTTP\s*\d{3}|[45]\d{2})\b")
 
 
 class LocalHeuristicClassifier:
@@ -118,8 +125,9 @@ class LocalHeuristicClassifier:
     def analyze_ticket(self, ticket: TicketInput) -> TriageResult:
         ticket.validate()
         started = time.perf_counter()
+        raw_text = f"{ticket.title} {ticket.description}"
         full_text = f"{ticket.title.strip()}. {ticket.description.strip()}"
-        text = f"{ticket.title} {ticket.description}".lower()
+        text = raw_text.lower()
 
         best_category = "Oprogramowanie"
         best_hits = 0
@@ -168,20 +176,17 @@ class LocalHeuristicClassifier:
             priority = "Niski"
 
         system_name = ""
-        for sys_cand in _SYSTEM_PATTERNS:
-            if sys_cand.lower() in text:
+        for sys_cand, sys_lower in _SYSTEM_PATTERNS_LOWER:
+            if sys_lower in text:
                 system_name = sys_cand
                 break
 
-        error_match = re.search(
-            r"\b(?:ERR_[A-Z0-9_]+|0x[0-9A-Fa-f]{6,8}|HTTP\s*\d{3}|[45]\d{2})\b",
-            f"{ticket.title} {ticket.description}",
-        )
+        error_match = _ERROR_CODE_RE.search(raw_text)
         error_code = error_match.group(0) if error_match else ""
 
         device = ""
-        for pat in _DEVICE_PATTERNS:
-            m = re.search(pat, f"{ticket.title} {ticket.description}", flags=re.IGNORECASE)
+        for pat in _DEVICE_REGEXES:
+            m = pat.search(raw_text)
             if m:
                 device = m.group(0)
                 break

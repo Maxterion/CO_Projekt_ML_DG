@@ -26,6 +26,7 @@ from src.data_loader import (
     filter_results,
     load_eval_dataframe,
     load_tickets_csv,
+    mask_results_pii,
     results_to_dataframe,
 )
 from src.metrics import evaluate_variant_predictions
@@ -44,8 +45,7 @@ from src.models import (
 from src.retry_cache import F0UsageTracker, ResponseCache
 from src.similarity import (
     DEFAULT_DUPLICATE_THRESHOLD,
-    annotate_queue_duplicates,
-    detect_duplicate_pairs,
+    analyze_queue_duplicates,
     find_similar_in_queue,
 )
 from src.tools import (
@@ -623,7 +623,7 @@ def main() -> None:
                     key="dup_threshold_slider",
                     help="Niższy próg (np. 0.30–0.40) pokazuje szersze podobieństwo tematyczne; wyższy (0.45+) wskazuje ścisłe duplikaty tej samej usterki.",
                 )
-                dup_pairs = detect_duplicate_pairs(queue, threshold=dup_threshold)
+                queue_annotated, dup_pairs = analyze_queue_duplicates(queue, threshold=dup_threshold)
                 if dup_pairs:
                     st.dataframe(
                         pd.DataFrame(dup_pairs)[
@@ -644,8 +644,6 @@ def main() -> None:
                     st.caption(
                         f"Brak par przekraczających próg **{dup_threshold:.0%}** w bieżącej kolejce — obniż suwak (np. do `0.30`), aby podejrzeć zgłoszenia pokrewne tematycznie."
                     )
-
-            queue_annotated = annotate_queue_duplicates(queue, threshold=dup_threshold)
 
             f1, f2, f3, f4 = st.columns([1.8, 1.6, 1.6, 2.0], vertical_alignment="bottom")
             sel_cats = f1.multiselect("Kategoria", options=list(CATEGORIES), key="filter_cats")
@@ -677,7 +675,8 @@ def main() -> None:
             )
 
             st.caption(f"Wyświetlono **{len(filtered)}** z **{len(queue_annotated)}** zgłoszeń.")
-            df_filtered = results_to_dataframe(filtered, mask_pii=mask_pii_export)
+            export_source = mask_results_pii(filtered) if mask_pii_export else filtered
+            df_filtered = results_to_dataframe(export_source, mask_pii=False)
 
             if df_filtered.empty:
                 st.info("Brak zgłoszeń spełniających wybrane kryteria filtrowania.")
@@ -752,7 +751,7 @@ def main() -> None:
                 exp1.download_button(
                     "Eksportuj przefiltrowane do CSV",
                     icon=":material/download:",
-                    data=export_results_csv_bytes(filtered, mask_pii=mask_pii_export),
+                    data=export_results_csv_bytes(export_source, mask_pii=False, dataframe=df_filtered),
                     file_name="triage_export.csv",
                     mime="text/csv",
                     width="stretch",
@@ -761,7 +760,7 @@ def main() -> None:
                 exp2.download_button(
                     "Eksportuj przefiltrowane do JSON",
                     icon=":material/data_object:",
-                    data=export_results_json_bytes(filtered, mask_pii=mask_pii_export),
+                    data=export_results_json_bytes(export_source, mask_pii=False),
                     file_name="triage_export.json",
                     mime="application/json",
                     width="stretch",
