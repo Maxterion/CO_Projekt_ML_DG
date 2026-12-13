@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:14:54.945137+00:00",
+  "generated_at": "2026-12-13T11:20:36.426625+00:00",
   "mode": "azure_language_plus_baseline",
   "eval_records": 32,
   "variants": [
@@ -112,7 +112,7 @@
           "f1": 0.4444
         }
       },
-      "avg_latency_ms": 0.65,
+      "avg_latency_ms": 0.76,
       "avg_confidence_score": 0.585,
       "needs_review_count": 20,
       "total_text_records": 0,
@@ -139,7 +139,7 @@
           "predicted_error_code": "ERR_CONNECTION_TIMED_OUT",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 5.17,
+          "latency_ms": 11.24,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -163,7 +163,7 @@
           "predicted_error_code": "",
           "expected_device": "myszka Logitech",
           "predicted_device": "",
-          "latency_ms": 0.48,
+          "latency_ms": 0.31,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -187,7 +187,7 @@
           "predicted_error_code": "HTTP 503",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 1.5,
+          "latency_ms": 1.07,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -211,7 +211,7 @@
           "predicted_error_code": "",
           "expected_device": "laptop Dell Latitude 5430",
           "predicted_device": "Dell Latitude 5430",
-          "latency_ms": 0.4,
+          "latency_ms": 0.3,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -235,7 +235,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.5,
+          "latency_ms": 0.29,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -259,7 +259,7 @@
           "predicted_error_code": "401",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.61,
+          "latency_ms": 0.66,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -283,7 +283,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "laptop",
-          "latency_ms": 0.54,
+          "latency_ms": 0.33,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -307,7 +307,7 @@
           "predicted_error_code": "0x80070005",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.33,
+          "latency_ms": 0.68,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -331,7 +331,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.28,
+          "latency_ms": 0.49,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -355,7 +355,7 @@
           "predicted_error_code": "403",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.56,
+          "latency_ms": 0.79,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -379,7 +379,7 @@
           "predicted_error_code": "HTTP 500",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.27,
+          "latency_ms": 0.29,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -403,7 +403,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.31,
+          "latency_ms": 0.52,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -427,7 +427,7 @@
           "predicted_error_code": "",
           "expected_device": "iPad Pro",
           "predicted_device": "",
-          "latency_ms": 0.39,
+          "latency_ms": 0.31,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -451,7 +451,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.86,
+          "latency_ms": 0.34,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -475,7 +475,7 @@
           "predicted_error_code": "",
           "expected_device": "laptop Lenovo ThinkPad T14",
           "predicted_device": "Lenovo ThinkPad T14",
-          "latency_ms": 0.43,
+          "latency_ms": 0.31,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -499,7 +499,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.31,
+          "latency_ms": 0.27,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -523,7 +523,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.42,
+          "latency_ms": 0.38,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -547,7 +547,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.61,
+          "latency_ms": 0.26,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -571,7 +571,7 @@
           "predicted_error_code": "",
           "expected_device": "zasilacz HP EliteBook",
           "predicted_device": "laptop",
-          "latency_ms": 0.38,
+          "latency_ms": 0.25,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -595,7 +595,7 @@
           "predicted_error_code": "ERR_NETWORK_CHANGED",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.78,
+          "latency_ms": 0.24,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -619,7 +619,7 @@
           "predicted_error_code": "",
           "expected_device": "terminal kasowy",
           "predicted_device": "",
-          "latency_ms": 0.28,
+          "latency_ms": 0.22,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -645,7 +645,7 @@
           "predicted_error_code": "ERR_CONNECTION_TIMED_OUT",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 5.17,
+          "latency_ms": 11.24,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -669,7 +669,7 @@
           "predicted_error_code": "",
           "expected_device": "myszka Logitech",
           "predicted_device": "",
-          "latency_ms": 0.48,
+          "latency_ms": 0.31,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -693,7 +693,7 @@
           "predicted_error_code": "HTTP 503",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 1.5,
+          "latency_ms": 1.07,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -717,7 +717,7 @@
           "predicted_error_code": "",
           "expected_device": "telefon służbowy",
           "predicted_device": "telefon służbowy",
-          "latency_ms": 0.97,
+          "latency_ms": 0.29,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -741,7 +741,7 @@
           "predicted_error_code": "",
           "expected_device": "słuchawek Jabra",
           "predicted_device": "",
-          "latency_ms": 0.73,
+          "latency_ms": 0.49,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -765,7 +765,7 @@
           "predicted_error_code": "",
           "expected_device": "laptop Dell Latitude 5430",
           "predicted_device": "Dell Latitude 5430",
-          "latency_ms": 0.4,
+          "latency_ms": 0.3,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -789,7 +789,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.5,
+          "latency_ms": 0.29,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -813,7 +813,7 @@
           "predicted_error_code": "401",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.61,
+          "latency_ms": 0.66,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -837,7 +837,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "laptop",
-          "latency_ms": 0.54,
+          "latency_ms": 0.33,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -861,7 +861,7 @@
           "predicted_error_code": "0x80070005",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.33,
+          "latency_ms": 0.68,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -885,7 +885,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.62,
+          "latency_ms": 0.79,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -909,7 +909,7 @@
           "predicted_error_code": "455",
           "expected_device": "",
           "predicted_device": "laptop",
-          "latency_ms": 0.3,
+          "latency_ms": 0.42,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -933,7 +933,7 @@
           "predicted_error_code": "",
           "expected_device": "drukarka HP LaserJet M404",
           "predicted_device": "HP LaserJet M404",
-          "latency_ms": 0.28,
+          "latency_ms": 0.34,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -957,7 +957,7 @@
           "predicted_error_code": "0xC0000005",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.57,
+          "latency_ms": 0.72,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -981,7 +981,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.28,
+          "latency_ms": 0.49,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1005,7 +1005,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.28,
+          "latency_ms": 0.49,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1029,7 +1029,7 @@
           "predicted_error_code": "",
           "expected_device": "stacja dokująca Dell WD19",
           "predicted_device": "Lenovo ThinkPad T14",
-          "latency_ms": 0.24,
+          "latency_ms": 0.36,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1053,7 +1053,7 @@
           "predicted_error_code": "403",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.56,
+          "latency_ms": 0.79,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1077,7 +1077,7 @@
           "predicted_error_code": "HTTP 500",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.27,
+          "latency_ms": 0.29,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1101,7 +1101,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.31,
+          "latency_ms": 0.52,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1149,7 +1149,7 @@
           "predicted_error_code": "",
           "expected_device": "iPad Pro",
           "predicted_device": "",
-          "latency_ms": 0.39,
+          "latency_ms": 0.31,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1173,7 +1173,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.86,
+          "latency_ms": 0.34,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1197,7 +1197,7 @@
           "predicted_error_code": "",
           "expected_device": "laptop Lenovo ThinkPad T14",
           "predicted_device": "Lenovo ThinkPad T14",
-          "latency_ms": 0.43,
+          "latency_ms": 0.31,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1221,7 +1221,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.31,
+          "latency_ms": 0.27,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1245,7 +1245,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.42,
+          "latency_ms": 0.38,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1269,7 +1269,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.61,
+          "latency_ms": 0.26,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1293,7 +1293,7 @@
           "predicted_error_code": "",
           "expected_device": "zasilacz HP EliteBook",
           "predicted_device": "laptop",
-          "latency_ms": 0.38,
+          "latency_ms": 0.25,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1317,7 +1317,7 @@
           "predicted_error_code": "ERR_NETWORK_CHANGED",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.78,
+          "latency_ms": 0.24,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1341,7 +1341,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.49,
+          "latency_ms": 0.23,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1365,7 +1365,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 0.43,
+          "latency_ms": 0.24,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1389,7 +1389,7 @@
           "predicted_error_code": "",
           "expected_device": "terminal kasowy",
           "predicted_device": "",
-          "latency_ms": 0.28,
+          "latency_ms": 0.22,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta wyłącznie o słowa kluczowe (wrażliwa na zaprzeczenia i fleksję)."
@@ -1505,7 +1505,7 @@
           "f1": 0.9091
         }
       },
-      "avg_latency_ms": 62.57,
+      "avg_latency_ms": 54.57,
       "avg_confidence_score": 0.8859,
       "needs_review_count": 1,
       "total_text_records": 128,
@@ -1532,7 +1532,7 @@
           "predicted_error_code": "",
           "expected_device": "myszka Logitech",
           "predicted_device": "myszka Logitech",
-          "latency_ms": 111.83,
+          "latency_ms": 86.28,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1556,7 +1556,7 @@
           "predicted_error_code": "",
           "expected_device": "telefon służbowy",
           "predicted_device": "telefon służbowy",
-          "latency_ms": 111.83,
+          "latency_ms": 86.28,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1580,7 +1580,7 @@
           "predicted_error_code": "",
           "expected_device": "słuchawek Jabra",
           "predicted_device": "słuchawek Jabra",
-          "latency_ms": 111.83,
+          "latency_ms": 86.28,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1604,7 +1604,7 @@
           "predicted_error_code": "-455",
           "expected_device": "",
           "predicted_device": "laptopem",
-          "latency_ms": 35.67,
+          "latency_ms": 35.72,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1628,7 +1628,7 @@
           "predicted_error_code": "",
           "expected_device": "drukarka HP LaserJet M404",
           "predicted_device": "drukarka HP LaserJet M404",
-          "latency_ms": 35.67,
+          "latency_ms": 35.72,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1652,7 +1652,7 @@
           "predicted_error_code": "0xC0000005",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 35.67,
+          "latency_ms": 35.72,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1676,7 +1676,7 @@
           "predicted_error_code": "",
           "expected_device": "stacja dokująca Dell WD19",
           "predicted_device": "stacja dokująca Dell WD19",
-          "latency_ms": 35.67,
+          "latency_ms": 35.72,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1700,7 +1700,7 @@
           "predicted_error_code": "403",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 35.67,
+          "latency_ms": 35.72,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language. Niska pewność — zalecana weryfikacja operatora L1."
@@ -1724,7 +1724,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 33.46,
+          "latency_ms": 32.56,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1748,7 +1748,7 @@
           "predicted_error_code": "",
           "expected_device": "zasilacz HP EliteBook",
           "predicted_device": "zasilacz HP EliteBook",
-          "latency_ms": 33.46,
+          "latency_ms": 32.56,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1772,7 +1772,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 33.46,
+          "latency_ms": 32.56,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1796,7 +1796,7 @@
           "predicted_error_code": "AADSTS50053",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 96.28,
+          "latency_ms": 100.39,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1822,7 +1822,7 @@
           "predicted_error_code": "ERR_CONNECTION_TIMED_OUT",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 111.83,
+          "latency_ms": 86.28,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1846,7 +1846,7 @@
           "predicted_error_code": "",
           "expected_device": "myszka Logitech",
           "predicted_device": "myszka Logitech",
-          "latency_ms": 111.83,
+          "latency_ms": 86.28,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1870,7 +1870,7 @@
           "predicted_error_code": "503",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 111.83,
+          "latency_ms": 86.28,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1894,7 +1894,7 @@
           "predicted_error_code": "",
           "expected_device": "telefon służbowy",
           "predicted_device": "telefon służbowy",
-          "latency_ms": 111.83,
+          "latency_ms": 86.28,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1918,7 +1918,7 @@
           "predicted_error_code": "",
           "expected_device": "słuchawek Jabra",
           "predicted_device": "słuchawek Jabra",
-          "latency_ms": 111.83,
+          "latency_ms": 86.28,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1942,7 +1942,7 @@
           "predicted_error_code": "",
           "expected_device": "laptop Dell Latitude 5430",
           "predicted_device": "laptop Dell Latitude 5430",
-          "latency_ms": 111.83,
+          "latency_ms": 86.28,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1966,7 +1966,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 111.83,
+          "latency_ms": 86.28,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -1990,7 +1990,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 111.83,
+          "latency_ms": 86.28,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2014,7 +2014,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "skanery",
-          "latency_ms": 111.83,
+          "latency_ms": 86.28,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2038,7 +2038,7 @@
           "predicted_error_code": "0x80070005",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 111.83,
+          "latency_ms": 86.28,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2062,7 +2062,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 35.67,
+          "latency_ms": 35.72,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2086,7 +2086,7 @@
           "predicted_error_code": "-455",
           "expected_device": "",
           "predicted_device": "laptopem",
-          "latency_ms": 35.67,
+          "latency_ms": 35.72,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2110,7 +2110,7 @@
           "predicted_error_code": "",
           "expected_device": "drukarka HP LaserJet M404",
           "predicted_device": "drukarka HP LaserJet M404",
-          "latency_ms": 35.67,
+          "latency_ms": 35.72,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2134,7 +2134,7 @@
           "predicted_error_code": "0xC0000005",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 35.67,
+          "latency_ms": 35.72,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2158,7 +2158,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 35.67,
+          "latency_ms": 35.72,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2182,7 +2182,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 35.67,
+          "latency_ms": 35.72,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2206,7 +2206,7 @@
           "predicted_error_code": "",
           "expected_device": "stacja dokująca Dell WD19",
           "predicted_device": "stacja dokująca Dell WD19",
-          "latency_ms": 35.67,
+          "latency_ms": 35.72,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2230,7 +2230,7 @@
           "predicted_error_code": "403",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 35.67,
+          "latency_ms": 35.72,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language. Niska pewność — zalecana weryfikacja operatora L1."
@@ -2254,7 +2254,7 @@
           "predicted_error_code": "500",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 35.67,
+          "latency_ms": 35.72,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2278,7 +2278,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 35.67,
+          "latency_ms": 35.72,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2302,7 +2302,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 33.46,
+          "latency_ms": 32.56,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2326,7 +2326,7 @@
           "predicted_error_code": "",
           "expected_device": "iPad Pro",
           "predicted_device": "iPad Pro",
-          "latency_ms": 33.46,
+          "latency_ms": 32.56,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2350,7 +2350,7 @@
           "predicted_error_code": "PKCS11_ERR_LOAD",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 33.46,
+          "latency_ms": 32.56,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2374,7 +2374,7 @@
           "predicted_error_code": "",
           "expected_device": "laptop Lenovo ThinkPad T14",
           "predicted_device": "laptop Lenovo ThinkPad T14",
-          "latency_ms": 33.46,
+          "latency_ms": 32.56,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2398,7 +2398,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 33.46,
+          "latency_ms": 32.56,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2422,7 +2422,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 33.46,
+          "latency_ms": 32.56,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2446,7 +2446,7 @@
           "predicted_error_code": "WSAETIMEDOUT",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 33.46,
+          "latency_ms": 32.56,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2470,7 +2470,7 @@
           "predicted_error_code": "",
           "expected_device": "zasilacz HP EliteBook",
           "predicted_device": "zasilacz HP EliteBook",
-          "latency_ms": 33.46,
+          "latency_ms": 32.56,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2494,7 +2494,7 @@
           "predicted_error_code": "ERR_NETWORK_CHANGED",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 33.46,
+          "latency_ms": 32.56,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2518,7 +2518,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 33.46,
+          "latency_ms": 32.56,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2542,7 +2542,7 @@
           "predicted_error_code": "AADSTS50053",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 96.28,
+          "latency_ms": 100.39,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2566,7 +2566,7 @@
           "predicted_error_code": "",
           "expected_device": "terminal kasowy",
           "predicted_device": "terminal kasowy",
-          "latency_ms": 96.28,
+          "latency_ms": 100.39,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Klasyfikacja oparta bezpośrednio na frazach kluczowych i sentymencie Azure AI Language."
@@ -2682,7 +2682,7 @@
           "f1": 0.9091
         }
       },
-      "avg_latency_ms": 38.26,
+      "avg_latency_ms": 40.45,
       "avg_confidence_score": 0.9459,
       "needs_review_count": 0,
       "total_text_records": 128,
@@ -2710,7 +2710,7 @@
           "predicted_error_code": "ERR_CONNECTION_TIMED_OUT",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 33.69,
+          "latency_ms": 33.71,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -2734,7 +2734,7 @@
           "predicted_error_code": "",
           "expected_device": "myszka Logitech",
           "predicted_device": "myszka Logitech",
-          "latency_ms": 33.69,
+          "latency_ms": 33.71,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -2758,7 +2758,7 @@
           "predicted_error_code": "503",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 33.69,
+          "latency_ms": 33.71,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -2782,7 +2782,7 @@
           "predicted_error_code": "",
           "expected_device": "telefon służbowy",
           "predicted_device": "telefon służbowy",
-          "latency_ms": 33.69,
+          "latency_ms": 33.71,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -2806,7 +2806,7 @@
           "predicted_error_code": "",
           "expected_device": "słuchawek Jabra",
           "predicted_device": "słuchawek Jabra",
-          "latency_ms": 33.69,
+          "latency_ms": 33.71,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -2830,7 +2830,7 @@
           "predicted_error_code": "",
           "expected_device": "laptop Dell Latitude 5430",
           "predicted_device": "laptop Dell Latitude 5430",
-          "latency_ms": 33.69,
+          "latency_ms": 33.71,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -2854,7 +2854,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 33.69,
+          "latency_ms": 33.71,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -2878,7 +2878,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 33.69,
+          "latency_ms": 33.71,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -2902,7 +2902,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "skanery",
-          "latency_ms": 33.69,
+          "latency_ms": 33.71,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -2926,7 +2926,7 @@
           "predicted_error_code": "0x80070005",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 33.69,
+          "latency_ms": 33.71,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -2950,7 +2950,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 35.82,
+          "latency_ms": 40.69,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -2974,7 +2974,7 @@
           "predicted_error_code": "-455",
           "expected_device": "",
           "predicted_device": "laptopem",
-          "latency_ms": 35.82,
+          "latency_ms": 40.69,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -2998,7 +2998,7 @@
           "predicted_error_code": "",
           "expected_device": "drukarka HP LaserJet M404",
           "predicted_device": "drukarka HP LaserJet M404",
-          "latency_ms": 35.82,
+          "latency_ms": 40.69,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3022,7 +3022,7 @@
           "predicted_error_code": "0xC0000005",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 35.82,
+          "latency_ms": 40.69,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3046,7 +3046,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 35.82,
+          "latency_ms": 40.69,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3070,7 +3070,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 35.82,
+          "latency_ms": 40.69,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3094,7 +3094,7 @@
           "predicted_error_code": "",
           "expected_device": "stacja dokująca Dell WD19",
           "predicted_device": "stacja dokująca Dell WD19",
-          "latency_ms": 35.82,
+          "latency_ms": 40.69,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3118,7 +3118,7 @@
           "predicted_error_code": "403",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 35.82,
+          "latency_ms": 40.69,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3142,7 +3142,7 @@
           "predicted_error_code": "500",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 35.82,
+          "latency_ms": 40.69,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3166,7 +3166,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 35.82,
+          "latency_ms": 40.69,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3190,7 +3190,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 32.94,
+          "latency_ms": 32.6,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3214,7 +3214,7 @@
           "predicted_error_code": "",
           "expected_device": "iPad Pro",
           "predicted_device": "iPad Pro",
-          "latency_ms": 32.94,
+          "latency_ms": 32.6,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3238,7 +3238,7 @@
           "predicted_error_code": "PKCS11_ERR_LOAD",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 32.94,
+          "latency_ms": 32.6,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3262,7 +3262,7 @@
           "predicted_error_code": "",
           "expected_device": "laptop Lenovo ThinkPad T14",
           "predicted_device": "laptop Lenovo ThinkPad T14",
-          "latency_ms": 32.94,
+          "latency_ms": 32.6,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3286,7 +3286,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 32.94,
+          "latency_ms": 32.6,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3310,7 +3310,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 32.94,
+          "latency_ms": 32.6,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3334,7 +3334,7 @@
           "predicted_error_code": "WSAETIMEDOUT",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 32.94,
+          "latency_ms": 32.6,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3358,7 +3358,7 @@
           "predicted_error_code": "",
           "expected_device": "zasilacz HP EliteBook",
           "predicted_device": "zasilacz HP EliteBook",
-          "latency_ms": 32.94,
+          "latency_ms": 32.6,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3382,7 +3382,7 @@
           "predicted_error_code": "ERR_NETWORK_CHANGED",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 32.94,
+          "latency_ms": 32.6,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3406,7 +3406,7 @@
           "predicted_error_code": "",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 32.94,
+          "latency_ms": 32.6,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3430,7 +3430,7 @@
           "predicted_error_code": "AADSTS50053",
           "expected_device": "",
           "predicted_device": "",
-          "latency_ms": 99.92,
+          "latency_ms": 112.19,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."
@@ -3454,7 +3454,7 @@
           "predicted_error_code": "",
           "expected_device": "terminal kasowy",
           "predicted_device": "terminal kasowy",
-          "latency_ms": 99.92,
+          "latency_ms": 112.19,
           "cache_hit": false,
           "estimated_cost_usd": 0.0,
           "notes": "Hybryda Azure AI Language + ITIL 2D (Incydent/Wniosek) + negacje pl-PL."

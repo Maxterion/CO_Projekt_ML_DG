@@ -97,7 +97,7 @@
         }
       }
     ],
-    "latency_ms": 36.08,
+    "latency_ms": 34.18,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -239,7 +239,7 @@
         }
       }
     ],
-    "latency_ms": 36.08,
+    "latency_ms": 34.18,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -362,7 +362,7 @@
         }
       }
     ],
-    "latency_ms": 36.08,
+    "latency_ms": 34.18,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -506,7 +506,7 @@
         }
       }
     ],
-    "latency_ms": 36.08,
+    "latency_ms": 34.18,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -670,7 +670,7 @@
         }
       }
     ],
-    "latency_ms": 36.08,
+    "latency_ms": 34.18,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -816,7 +816,7 @@
         }
       }
     ],
-    "latency_ms": 36.08,
+    "latency_ms": 34.18,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -954,7 +954,7 @@
         }
       }
     ],
-    "latency_ms": 36.08,
+    "latency_ms": 34.18,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -1091,7 +1091,7 @@
         }
       }
     ],
-    "latency_ms": 36.08,
+    "latency_ms": 34.18,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -1258,7 +1258,7 @@
         }
       }
     ],
-    "latency_ms": 36.08,
+    "latency_ms": 34.18,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -1378,7 +1378,7 @@
         }
       }
     ],
-    "latency_ms": 36.08,
+    "latency_ms": 34.18,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -1532,7 +1532,7 @@
         }
       }
     ],
-    "latency_ms": 32.8,
+    "latency_ms": 33.9,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -1671,7 +1671,7 @@
         }
       }
     ],
-    "latency_ms": 32.8,
+    "latency_ms": 33.9,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -1832,7 +1832,7 @@
         }
       }
     ],
-    "latency_ms": 32.8,
+    "latency_ms": 33.9,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -1978,7 +1978,7 @@
         }
       }
     ],
-    "latency_ms": 32.8,
+    "latency_ms": 33.9,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -2104,7 +2104,7 @@
         }
       }
     ],
-    "latency_ms": 32.8,
+    "latency_ms": 33.9,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -2230,7 +2230,7 @@
         }
       }
     ],
-    "latency_ms": 32.8,
+    "latency_ms": 33.9,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -2351,7 +2351,7 @@
         }
       }
     ],
-    "latency_ms": 32.8,
+    "latency_ms": 33.9,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -2502,7 +2502,7 @@
         }
       }
     ],
-    "latency_ms": 32.8,
+    "latency_ms": 33.9,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -2610,7 +2610,7 @@
         }
       }
     ],
-    "latency_ms": 32.8,
+    "latency_ms": 33.9,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -2773,7 +2773,7 @@
         }
       }
     ],
-    "latency_ms": 32.8,
+    "latency_ms": 33.9,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -2932,7 +2932,7 @@
         }
       }
     ],
-    "latency_ms": 32.51,
+    "latency_ms": 33.5,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -3059,7 +3059,7 @@
         }
       }
     ],
-    "latency_ms": 32.51,
+    "latency_ms": 33.5,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -3188,7 +3188,7 @@
         }
       }
     ],
-    "latency_ms": 32.51,
+    "latency_ms": 33.5,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -3316,7 +3316,7 @@
         }
       }
     ],
-    "latency_ms": 32.51,
+    "latency_ms": 33.5,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -3441,7 +3441,7 @@
         }
       }
     ],
-    "latency_ms": 32.51,
+    "latency_ms": 33.5,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -3572,7 +3572,7 @@
         }
       }
     ],
-    "latency_ms": 32.51,
+    "latency_ms": 33.5,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -3755,7 +3755,7 @@
         }
       }
     ],
-    "latency_ms": 32.51,
+    "latency_ms": 33.5,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -3874,7 +3874,7 @@
         }
       }
     ],
-    "latency_ms": 32.51,
+    "latency_ms": 33.5,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -3988,7 +3988,7 @@
         }
       }
     ],
-    "latency_ms": 32.51,
+    "latency_ms": 33.5,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -4116,7 +4116,7 @@
         }
       }
     ],
-    "latency_ms": 32.51,
+    "latency_ms": 33.5,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -4272,7 +4272,7 @@
         }
       }
     ],
-    "latency_ms": 36.43,
+    "latency_ms": 34.23,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -4397,7 +4397,7 @@
         }
       }
     ],
-    "latency_ms": 36.43,
+    "latency_ms": 34.23,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -4535,7 +4535,7 @@
         }
       }
     ],
-    "latency_ms": 36.43,
+    "latency_ms": 34.23,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -4678,7 +4678,7 @@
         }
       }
     ],
-    "latency_ms": 36.43,
+    "latency_ms": 34.23,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -4813,7 +4813,7 @@
         }
       }
     ],
-    "latency_ms": 36.43,
+    "latency_ms": 34.23,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -4953,7 +4953,7 @@
         }
       }
     ],
-    "latency_ms": 36.43,
+    "latency_ms": 34.23,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -5068,7 +5068,7 @@
         }
       }
     ],
-    "latency_ms": 36.43,
+    "latency_ms": 34.23,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -5183,7 +5183,7 @@
         }
       }
     ],
-    "latency_ms": 36.43,
+    "latency_ms": 34.23,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -5320,7 +5320,7 @@
         }
       }
     ],
-    "latency_ms": 36.43,
+    "latency_ms": 34.23,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -5433,7 +5433,7 @@
         }
       }
     ],
-    "latency_ms": 36.43,
+    "latency_ms": 34.23,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -5557,7 +5557,7 @@
         }
       }
     ],
-    "latency_ms": 33.31,
+    "latency_ms": 33.24,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -5661,7 +5661,7 @@
         }
       }
     ],
-    "latency_ms": 33.31,
+    "latency_ms": 33.24,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -5788,7 +5788,7 @@
         }
       }
     ],
-    "latency_ms": 33.31,
+    "latency_ms": 33.24,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -5922,7 +5922,7 @@
         }
       }
     ],
-    "latency_ms": 33.31,
+    "latency_ms": 33.24,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -6053,7 +6053,7 @@
         }
       }
     ],
-    "latency_ms": 33.31,
+    "latency_ms": 33.24,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -6227,7 +6227,7 @@
         }
       }
     ],
-    "latency_ms": 33.31,
+    "latency_ms": 33.24,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -6360,7 +6360,7 @@
         }
       }
     ],
-    "latency_ms": 33.31,
+    "latency_ms": 33.24,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -6493,7 +6493,7 @@
         }
       }
     ],
-    "latency_ms": 33.31,
+    "latency_ms": 33.24,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -6631,7 +6631,7 @@
         }
       }
     ],
-    "latency_ms": 33.31,
+    "latency_ms": 33.24,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -6792,7 +6792,7 @@
         }
       }
     ],
-    "latency_ms": 33.31,
+    "latency_ms": 33.24,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -6930,7 +6930,7 @@
         }
       }
     ],
-    "latency_ms": 31.76,
+    "latency_ms": 33.06,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -7066,7 +7066,7 @@
         }
       }
     ],
-    "latency_ms": 31.76,
+    "latency_ms": 33.06,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -7208,7 +7208,7 @@
         }
       }
     ],
-    "latency_ms": 31.76,
+    "latency_ms": 33.06,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -7349,7 +7349,7 @@
         }
       }
     ],
-    "latency_ms": 31.76,
+    "latency_ms": 33.06,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -7491,7 +7491,7 @@
         }
       }
     ],
-    "latency_ms": 31.76,
+    "latency_ms": 33.06,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -7607,7 +7607,7 @@
         }
       }
     ],
-    "latency_ms": 31.76,
+    "latency_ms": 33.06,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -7753,7 +7753,7 @@
         }
       }
     ],
-    "latency_ms": 31.76,
+    "latency_ms": 33.06,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -7880,7 +7880,7 @@
         }
       }
     ],
-    "latency_ms": 31.76,
+    "latency_ms": 33.06,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -8037,7 +8037,7 @@
         }
       }
     ],
-    "latency_ms": 31.76,
+    "latency_ms": 33.06,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,
@@ -8158,7 +8158,7 @@
         }
       }
     ],
-    "latency_ms": 31.76,
+    "latency_ms": 33.06,
     "text_records_used": 4,
     "batch_size": 10,
     "estimated_cost_usd": 0.0,

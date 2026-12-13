@@ -94,21 +94,29 @@ def _render_markdown_report(comparison: dict) -> str:
             "",
             f"## Przypadki testowe (pierwsze 15 rekordów — wariant `{best['variant']}`)",
             "",
-            "| ID | Typ ITIL | Tytuł | Oczekiwana kat. | Otrzymana kat. | Oczekiwany prio. | Otrzymany prio. | Zgodność |",
-            "|---|---|---|---|---|---|---|---|",
+            "| ID | Typ ITIL | Dane wejściowe (tytuł) | Oczekiwana kat. | Otrzymana kat. | Oczekiwany prio. | Otrzymany prio. | Zgodność | Uwagi |",
+            "|---|---|---|---|---|---|---|---|---|",
         ]
     )
     for case in best["cases"][:15]:
         ok_str = "TAK" if case["exact_match"] else "NIE"
         title_short = case["title"][:42] + ("..." if len(case["title"]) > 42 else "")
+        note_parts: list[str] = []
+        if case.get("expected_system"):
+            note_parts.append(f"system: {case['expected_system']}")
+        if case.get("expected_error_code"):
+            note_parts.append(f"kod: {case['expected_error_code']}")
+        if case.get("expected_device"):
+            note_parts.append(f"sprzęt: {case['expected_device']}")
+        notes_str = "; ".join(note_parts) if note_parts else str(case.get("notes", ""))
         lines.append(
             f"| {case['ticket_id']} | {case.get('ticket_type', 'Incydent')} | {title_short} | "
             f"{case['expected_category']} | {case['predicted_category']} | "
-            f"{case['expected_priority']} | {case['predicted_priority']} | {ok_str} |"
+            f"{case['expected_priority']} | {case['predicted_priority']} | {ok_str} | {notes_str} |"
         )
 
+    lines.extend(["", f"## Analiza błędnych przypadków ({best['variant']})", ""])
     if best["errors"]:
-        lines.extend(["", f"## Analiza błędnych przypadków ({best['variant']})", ""])
         for err in best["errors"]:
             lines.append(
                 f"- **{err['ticket_id']}** ({err['title']}): "
@@ -116,14 +124,17 @@ def _render_markdown_report(comparison: dict) -> str:
                 f"prio `{err['expected_priority']}` -> `{err['predicted_priority']}`"
             )
     else:
-        lines.extend(
-            [
-                "",
-                f"## Analiza błędnych przypadków ({best['variant']})",
-                "",
-                "Brak błędów klasyfikacji kategorii i priorytetu na zbiorze testowym (32/32 zgodne).",
-            ]
-        )
+        lines.append("Brak błędów klasyfikacji kategorii i priorytetu na zbiorze testowym (32/32 zgodne).")
+
+    for other in variants[:-1]:
+        if other.get("errors"):
+            lines.extend(["", f"### Przykładowe błędy wariantu porównawczego `{other['variant']}` ({other['error_count']} łącznie)", ""])
+            for err in other["errors"][:5]:
+                lines.append(
+                    f"- **{err['ticket_id']}** ({err['title']}): "
+                    f"kat `{err['expected_category']}` -> `{err['predicted_category']}`, "
+                    f"prio `{err['expected_priority']}` -> `{err['predicted_priority']}`"
+                )
 
     return "\n".join(lines) + "\n"
 
